@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>అలనాటి | Alanaati - Vintage Candles & Letters</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* === Global Styles === */
+        :root {
+            --cream: #F5F1E6;
+            --brown: #3A3226;
+            --gold: #D4AF37;
+            --paper: #FFF8E7;
+            --light-brown: #6B5C43;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Old Standard TT', 'Times New Roman', serif;
+            background-color: var(--cream);
+            color: var(--brown);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path fill="rgba(0,0,0,0.05)" d="M0 0h100v100H0z"/><path fill="none" stroke="rgba(0,0,0,0.1)" stroke-width="0.5" d="M0 0h100v100H0z"/></svg>');
+            background-size: 30px 30px;
+        }
+
+        /* === Header & Logo === */
+        header {
+            text-align: center;
+            padding: 1.5rem 1rem;
+            position: relative;
+            background-color: var(--cream);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo-container {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .telugu-logo {
+            font-family: 'Noto Sans Telugu', serif;
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: var(--brown);
+            margin: 0;
+            position: relative;
+            display: inline-block;
+        }
+
+        .english-logo {
+            font-size: 1rem;
+            letter-spacing: 3px;
+            color: var(--brown);
+            margin-top: 0.5rem;
+        }
+
+        .logo-decoration {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="none" stroke="%233A3226" stroke-width="1.5" d="M20,20 Q50,10 80,20 T80,80 Q50,90 20,80 T20,20"/></svg>');
+            background-repeat: no-repeat;
+            opacity: 0.3;
+            z-index: -1;
+        }
+
+        .decoration-left {
+            left: -30px;
+            top: -15px;
+            transform: rotate(-15deg);
+        }
+
+        .decoration-right {
+            right: -30px;
+            bottom: -15px;
+            transform: rotate(15deg);
+        }
+
+        /* === Navigation === */
+        nav {
+            text-align: center;
+            margin: 0;
+            border-top: 1px dashed var(--brown);
+            border-bottom: 1px dashed var(--brown);
+            padding: 0.5rem 0;
+            overflow-x: auto;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+            background-color: var(--cream);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--brown);
+            text-decoration: none;
+            margin: 0 0.8rem;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            position: relative;
+            display: inline-block;
+            padding: 0.3rem 0;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: var(--brown);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--brown);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        /* === Hero Section === */
+        .hero {
+            position: relative;
+            height: 80vh;
+            min-height: 400px;
+            max-height: 800px;
+            background-image: url('https://i.pinimg.com/736x/14/6b/7c/146b7cff9b8b8b07b1aec718a301915a.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 0 1rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(58, 50, 38, 0.2);
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            background-color: rgba(245, 241, 230, 0.9);
+            border: 1px solid rgba(58, 50, 38, 0.2);
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+            border-radius: 3px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: normal;
+            letter-spacing: 1px;
+            line-height: 1.3;
+            color: var(--brown);
+        }
+
+        .hero p {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            color: var(--light-brown);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            background-color: var(--brown);
+            color: var(--cream);
+            text-decoration: none;
+            border: none;
+            font-family: inherit;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .btn:hover {
+            background-color: var(--gold);
+            color: var(--brown);
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--brown);
+            border: 1px solid var(--brown);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--brown);
+            color: var(--cream);
+        }
+
+        /* === Products Section === */
+        .products {
+            padding: 3rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.6rem;
+            margin-bottom: 2rem;
+            position: relative;
+            letter-spacing: 1px;
+            color: var(--brown);
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: var(--brown);
+            margin: 0.5rem auto;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1rem;
+            color: var(--light-brown);
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            background-color: var(--paper);
+            border: 1px solid rgba(58, 50, 38, 0.2);
+            padding: 1.5rem;
+            position: relative;
+            transition: all 0.3s ease;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--gold);
+            color: var(--brown);
+            padding: 0.2rem 0.5rem;
+            font-size: 0.7rem;
+            border-radius: 2px;
+            font-weight: bold;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(58, 50, 38, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.03);
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--brown);
+        }
+
+        .product-price {
+            color: var(--gold);
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: var(--light-brown);
+            font-size: 0.9rem;
+            font-weight: normal;
+        }
+
+        .product-description {
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+            color: var(--light-brown);
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        /* === Testimonials === */
+        .testimonials {
+            padding: 3rem 1rem;
+            background-color: var(--paper);
+            border-top: 1px dashed var(--brown);
+            border-bottom: 1px dashed var(--brown);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background-color: var(--cream);
+            padding: 1.5rem;
+            border-radius: 3px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            border: 1px solid rgba(58,50,38,0.1);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: var(--light-brown);
+            position: relative;
+        }
+
+        .testimonial-text:before {
+            content: '"';
+            font-size: 3rem;
+            position: absolute;
+            top: -1rem;
+            left: -1rem;
+            color: rgba(58,50,38,0.1);
+            line-height: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 0.8rem;
+            border: 1px solid rgba(58,50,38,0.2);
+        }
+
+        .author-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .author-name {
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .author-title {
+            font-size: 0.8rem;
+            color: var(--light-brown);
+        }
+
+        /* === Vintage Letter Effect === */
+        .letter-container {
+            background-color: var(--paper);
+            border: 1px solid rgba(58, 50, 38, 0.2);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 800px;
+            position: relative;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke="%233A3226" stroke-width="0.3" stroke-dasharray="2,2" d="M10,10 L90,10 L90,90 L10,90 Z"/></svg>');
+            background-size: 100px 100px;
+            background-repeat: repeat;
+            background-position: center;
+        }
+
+        .letter-container:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            background: linear-gradient(to bottom, rgba(58, 50, 38, 0.1), transparent);
+        }
+
+        .letter-content {
+            position: relative;
+            background-color: var(--paper);
+            padding: 1.5rem;
+        }
+
+        .ink-spot {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="rgba(58,50,38,0.05)" d="M30,30 Q50,10 70,30 T70,70 Q50,90 30,70 T30,30"/></svg>');
+            background-repeat: no-repeat;
+            opacity: 0.3;
+        }
+
+        .ink-1 {
+            top: -15px;
+            right: -15px;
+            transform: rotate(45deg);
+        }
+
+        .ink-2 {
+            bottom: -20px;
+            left: -20px;
+            transform: rotate(-15deg);
+        }
+
+        /* === Features Section === */
+        .features {
+            padding: 3rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+            color: var(--brown);
+        }
+
+        .feature-description {
+            font-size: 0.9rem;
+            color: var(--light-brown);
+        }
+
+        /* === Order Form === */
+        .order-section {
+            padding: 3rem 1rem;
+            background-color: var(--paper);
+            border-top: 1px dashed var(--brown);
+            border-bottom: 1px dashed var(--brown);
+        }
+
+        .order-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 1.5rem;
+            background-color: var(--cream);
+            border: 1px solid rgba(58, 50, 38, 0.2);
+            border-radius: 3px;
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.4rem;
+            font-size: 0.85rem;
+            color: var(--brown);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.6rem;
+            border: 1px solid rgba(58, 50, 38, 0.3);
+            background-color: var(--paper);
+            font-family: inherit;
+            font-size: 0.85rem;
+            border-radius: 2px;
+            transition: border 0.3s ease;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .payment-method {
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px dashed var(--brown);
+        }
+
+        .payment-options {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .payment-option {
+            display: flex;
+            align-items: center;
+            padding: 0.8rem;
+            border: 1px solid rgba(58,50,38,0.2);
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .payment-option:hover {
+            border-color: var(--gold);
+        }
+
+        .payment-option input {
+            width: auto;
+            margin-right: 0.8rem;
+        }
+
+        .payment-option label {
+            margin-bottom: 0;
+            flex: 1;
+            cursor: pointer;
+        }
+
+        .payment-icon {
+            font-size: 1.5rem;
+            margin-right: 0.8rem;
+            color: var(--gold);
+        }
+
+        .qr-code {
+            text-align: center;
+            margin: 1.2rem 0;
+            padding: 1rem;
+            background-color: white;
+            border-radius: 3px;
+            border: 1px solid rgba(58,50,38,0.1);
+        }
+
+        .qr-code img {
+            max-width: 180px;
+            border: 1px solid rgba(58, 50, 38, 0.1);
+            padding: 0.5rem;
+            background-color: white;
+        }
+
+        .qr-instructions {
+            font-size: 0.8rem;
+            margin-top: 0.5rem;
+            color: var(--light-brown);
+        }
+
+        /* === FAQ Section === */
+        .faq {
+            padding: 3rem 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border-bottom: 1px dashed rgba(58,50,38,0.2);
+            padding-bottom: 1rem;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: var(--brown);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+
+        .faq-question:after {
+            content: '+';
+            font-size: 1.2rem;
+        }
+
+        .faq-question.active:after {
+            content: '-';
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: var(--light-brown);
+            font-size: 0.9rem;
+        }
+
+        .faq-answer.show {
+            max-height: 500px;
+        }
+
+        /* === Footer === */
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.85rem;
+            color: var(--brown);
+            background-color: var(--cream);
+            border-top: 1px dashed var(--brown);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto 2rem;
+            text-align: left;
+        }
+
+        .footer-column h3 {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--brown);
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 1px;
+            background: var(--brown);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-column a {
+            color: var(--light-brown);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: var(--brown);
+        }
+
+        .social-links {
+            margin: 1.5rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            color: var(--brown);
+            text-decoration: none;
+            font-size: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--paper);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: var(--gold);
+            color: var(--brown);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            margin-top: 1rem;
+            color: var(--light-brown);
+        }
+
+        /* === Animations === */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes typewriter {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .fade-in {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .typewriter {
+            overflow: hidden;
+            white-space: nowrap;
+            animation: typewriter 2s steps(40) 1s 1 normal both;
+        }
+
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* === Responsive Design === */
+        @media (max-width: 768px) {
+            .telugu-logo {
+                font-size: 2.2rem;
+            }
+            
+            .english-logo {
+                font-size: 0.9rem;
+                letter-spacing: 2px;
+            }
+            
+            .logo-decoration {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            .hero p {
+                font-size: 0.9rem;
+            }
+            
+            .section-title {
+                font-size: 1.4rem;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                right: 1rem;
+                top: 1rem;
+            }
+
+            nav {
+                display: none;
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--cream);
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                border-top: 1px dashed var(--brown);
+                border-bottom: 1px dashed var(--brown);
+                padding: 1rem 0;
+                z-index: 99;
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav a {
+                display: block;
+                margin: 0.5rem 1rem;
+                padding: 0.5rem;
+                border-bottom: 1px dashed rgba(58,50,38,0.1);
+            }
+
+            .hero {
+                height: 70vh;
+                min-height: 350px;
+            }
+
+            .hero-content {
+                padding: 1.5rem;
+                margin: 0 1rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .letter-container {
+                padding: 1.2rem;
+                margin: 2rem 1rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .footer-column {
+                text-align: center;
+            }
+
+            .footer-column h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .telugu-logo {
+                font-size: 3.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Animated Telugu Logo -->
+    <header>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="logo-container">
+            <div class="logo-decoration decoration-left"></div>
+            <h1 class="telugu-logo typewriter">అలనాటి</h1>
+            <p class="english-logo fade-in">ALANAATI | SCENTED CANDLES | VINTAGE LETTERS</p>
+            <div class="logo-decoration decoration-right"></div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">Our Story</a>
+        <a href="#features">Why Choose Us</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Vintage Letters & Scented Candles</h1>
+            <p>Handcrafted with love, each piece tells a story. Create beautiful memories with our premium collections that blend tradition with modern elegance.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="#order" class="btn">Order Now</a>
+                <a href="#products" class="btn btn-secondary">Explore</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2 class="section-title">Our Premium Collection</h2>
+        <p class="section-subtitle">Each product is carefully crafted to bring warmth and nostalgia to your special moments</p>
+        
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <span class="product-badge">Bestseller</span>
+                <img src="data:image/jpeg;base64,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" alt="Premium Candle Box" class="product-image">
+                <h3 class="product-title">The Royal Collection</h3>
+                <p class="product-price">₹1,499 <span class="original-price">₹1,999</span></p>
+                <p class="product-description">Our signature scented candles in hand-painted vintage boxes with 60+ hours burn time. Available in lavender, sandalwood, and jasmine fragrances.</p>
+                <div class="product-actions">
+                    <a href="#order" class="btn" style="flex: 1;">Order Now</a>
+                    <button class="btn btn-secondary" style="flex: 1;" onclick="showProductDetails('royal')">Details</button>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card">
+                <span class="product-badge">Personalized</span>
+                <img src="data:image/jpeg;base64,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" alt="Vintage Letter Set" class="product-image">
+                <h3 class="product-title">Timeless Letters</h3>
+                <p class="product-price">₹999 <span class="original-price">₹1,299</span></p>
+                <p class="product-description">Authentic vintage-style letters with personalized messages. Choose from our templates or send us your own text to be transformed into a vintage masterpiece.</p>
+                <div class="product-actions">
+                    <a href="#order" class="btn" style="flex: 1;">Order Now</a>
+                    <button class="btn btn-secondary" style="flex: 1;" onclick="showProductDetails('letters')">Details</button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card">
+                <span class="product-badge">New Launch</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS64mJAv7oiDOj4qzQswip35RaVSAgVWvlX0g&s" alt="New Launch Box" class="product-image">
+                <h3 class="product-title">Monsoon Special</h3>
+                <p class="product-price">₹1,299</p>
+                <p class="product-description">New premium box with rain-inspired fragrances (petrichor, wet earth, monsoon blooms). Limited edition with handcrafted paper wrapping.</p>
+                <div class="product-actions">
+                    <a href="#order" class="btn" style="flex: 1;">Pre-order</a>
+                    <button class="btn btn-secondary" style="flex: 1;" onclick="showProductDetails('monsoon')">Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vintage Letter Section -->
+    <section class="products" id="about">
+        <div class="letter-container">
+            <div class="ink-spot ink-1"></div>
+            <div class="ink-spot ink-2"></div>
+            <div class="letter-content">
+                <h2 class="section-title">The Alanaati Story</h2>
+                <p>Dear Friend,</p>
+                <p>In a world of fleeting digital messages, we founded Alanaati to bring back the timeless charm of handwritten letters and the warm glow of candlelight. Our journey began in a small Hyderabad studio where we experimented with wax blends and antique paper treatments.</p>
+                <p>Each candle is hand-poured in small batches using premium soy wax and pure essential oils. Our vintage letters are crafted using traditional paper aging techniques - no two pieces are exactly alike, just like the memories they help preserve.</p>
+                <p>We work with local artisans to create products that honor Indian craftsmanship while meeting modern aesthetic standards. From the fragrances inspired by our childhood memories to the Telugu calligraphy in our designs, every detail tells a story.</p>
+                <p>With love,</p>
+                <p>The Alanaati Team</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-title">Why Choose Alanaati</h2>
+        <p class="section-subtitle">We combine traditional craftsmanship with modern quality standards</p>
+        
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-paper"></i>
+                </div>
+                <h3 class="feature-title">Handcrafted</h3>
+                <p class="feature-description">Each product is made by hand with attention to detail, ensuring unique character in every piece.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3 class="feature-title">Natural Materials</h3>
+                <p class="feature-description">We use eco-friendly soy wax, pure essential oils, and recycled paper for all our products.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3 class="feature-title">Premium Quality</h3>
+                <p class="feature-description">Our candles burn cleaner and longer, while our letters use archival-quality inks that won't fade.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 class="feature-title">Made with Love</h3>
+                <p class="feature-description">Every order is packed with care, including a handwritten thank-you note from our team.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+        
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-text">
+                    The vintage letter I ordered for my parents' anniversary brought tears to their eyes. The attention to detail in the aging process made it look like a genuine family heirloom.
+                </div>
+                <div class="testimonial-author">
+                    <img src="" alt="Priya K." class="author-avatar">
+                    <div class="author-info">
+                        <span class="author-name">Priya K.</span>
+                        <span class="author-title">Hyderabad</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-text">
+                    The sandalwood candle fills my entire apartment with the most beautiful fragrance. I've bought three already - one for me and two as gifts. The packaging is exquisite!
+                </div>
+                <div class="testimonial-author">
+                    <img src="" alt="Rahul S." class="author-avatar">
+                    <div class="author-info">
+                        <span class="author-name">Rahul S.</span>
+                        <span class="author-title">Bangalore</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-text">
+                    As someone who values sustainability, I appreciate that Alanaati uses eco-friendly materials without compromising on quality or aesthetics. Their monsoon candle is magical!
+                </div>
+                <div class="testimonial-author">
+                    <img src="" alt="Ananya M." class="author-avatar">
+                    <div class="author-info">
+                        <span class="author-name">Ananya M.</span>
+                        <span class="author-title">Mumbai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">How long does shipping take?</div>
+            <div class="faq-answer">
+                <p>We process orders within 1-2 business days. Shipping typically takes 3-5 business days within India via standard delivery. For urgent orders, please contact us for expedited shipping options.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Can I customize the vintage letters?</div>
+            <div class="faq-answer">
+                <p>Absolutely! You can either choose from our curated templates or provide your own text (up to 500 words). We'll work with you to select the perfect paper style, ink color, and aging level to match your vision.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Are your candles safe to burn?</div>
+            <div class="faq-answer">
+                <p>Yes, our candles are made from natural soy wax with cotton wicks and pure essential oils. They're non-toxic and burn cleanly. As with all candles, we recommend burning them on a stable, heat-resistant surface away from drafts and never leaving them unattended.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Do you offer international shipping?</div>
+            <div class="faq-answer">
+                <p>Currently, we only ship within India. However, we're working on expanding our shipping options. Please check back with us in the future or follow our Instagram for updates.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">What's your return policy?</div>
+            <div class="faq-answer">
+                <p>We accept returns within 7 days of delivery for damaged or defective items. Due to the personalized nature of our products, we cannot accept returns for change of mind. Please contact us immediately if there are any issues with your order.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-section" id="order">
+        <h2 class="section-title">Place Your Order</h2>
+        <p class="section-subtitle">Fill out the form below and we'll prepare your personalized order</p>
+        
+        <div class="order-container">
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your 10-digit mobile number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Shipping Address</label>
+                    <textarea id="address" name="address" required placeholder="Enter your complete shipping address with PIN code"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="product">Select Product</label>
+                    <select id="product" name="product" required>
+                        <option value="">-- Choose Product --</option>
+                        <option value="royal">The Royal Collection (₹1,499)</option>
+                        <option value="letters">Timeless Letters (₹999)</option>
+                        <option value="monsoon">Monsoon Special (₹1,299)</option>
+                        <option value="custom">Custom Order (Contact for Pricing)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantity">Quantity</label>
+                    <select id="quantity" name="quantity" required>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5+">5+ (Contact for Bulk Discount)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Special Instructions</label>
+                    <textarea id="message" name="message" placeholder="Any customization requests, gift messages, or special notes"></textarea>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>Payment Method</h3>
+                    <p>Please complete your payment to confirm your order</p>
+                    
+                    <div class="payment-options">
+                        <div class="payment-option" onclick="selectPayment('upi')">
+                            <input type="radio" id="upi" name="payment" value="upi" checked>
+                            <label for="upi"><i class="fas fa-mobile-alt payment-icon"></i> UPI Payment</label>
+                        </div>
+                        
+                        <div class="payment-option" onclick="selectPayment('bank')">
+                            <input type="radio" id="bank" name="payment" value="bank">
+                            <label for="bank"><i class="fas fa-university payment-icon"></i> Bank Transfer</label>
+                        </div>
+                    </div>
+                    
+                    <div id="upiSection">
+                        <div class="qr-code">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=UPIID:alanaati@upi" alt="UPI QR Code">
+                            <p class="qr-instructions">Scan this QR code to pay via PhonePe, Google Pay, or any UPI app</p>
+                            <p class="qr-instructions">Or send to: <strong>alanaati@upi</strong></p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="transaction">Transaction ID/UTR Number</label>
+                            <input type="text" id="transaction" name="transaction" required placeholder="Enter your payment transaction ID">
+                        </div>
+                    </div>
+                    
+                    <div id="bankSection" style="display: none;">
+                        <div class="form-group">
+                            <label>Bank Details</label>
+                            <p style="font-size: 0.9rem; color: var(--light-brown); margin: 0.5rem 0;">
+                                Account Name: Alanaati Crafts<br>
+                                Account Number: 1234567890<br>
+                                IFSC Code: ABCD0123456<br>
+                                Bank: State Bank of India<br>
+                                Branch: Banjara Hills, Hyderabad
+                            </p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bankTransaction">Transaction ID/UTR Number</label>
+                            <input type="text" id="bankTransaction" name="bankTransaction" placeholder="Enter your bank transaction ID">
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">Place Order</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#order">Order</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> hello@alanaati.com</li>
+                    <li><i class="fas fa-phone" style="margin-right: 0.5rem;"></i> +91 12345 43210</li>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> Hyderabad, Telangana</li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Shop Policies</h3>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://instagram.com/alanaati" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://facebook.com/alanaati" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="mailto:hello@alanaati.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        
+        <p class="copyright">© <span id="year"></span> Alanaati. All rights reserved.</p>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div id="productModal" class="modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(58,50,38,0.8); z-index: 1000; overflow-y: auto;">
+        <div style="position: relative; background-color: var(--paper); max-width: 800px; margin: 2rem auto; padding: 2rem; border-radius: 3px;">
+            <button onclick="closeModal()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+            const icon = this.querySelector('i');
+            if (mainNav.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    mainNav.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // FAQ accordion functionality
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                question.classList.toggle('active');
+                
+                if (question.classList.contains('active')) {
+                    answer.classList.add('show');
+                } else {
+                    answer.classList.remove('show');
+                }
+                
+                // Close other open FAQs
+                faqQuestions.forEach(q => {
+                    if (q !== question && q.classList.contains('active')) {
+                        q.classList.remove('active');
+                        q.nextElementSibling.classList.remove('show');
+                    }
+                });
+            });
+        });
+
+        // Payment method toggle
+        function selectPayment(method) {
+            if (method === 'upi') {
+                document.getElementById('upiSection').style.display = 'block';
+                document.getElementById('bankSection').style.display = 'none';
+                document.getElementById('transaction').required = true;
+                document.getElementById('bankTransaction').required = false;
+            } else {
+                document.getElementById('upiSection').style.display = 'none';
+                document.getElementById('bankSection').style.display = 'block';
+                document.getElementById('transaction').required = false;
+                document.getElementById('bankTransaction').required = true;
+            }
+        }
+
+        // Form submission
+        document.getElementById('order-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple validation
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const product = document.getElementById('product').value;
+            
+            if (!name || !email || !phone || !address || product === '') {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            // Check payment details
+            const paymentMethod = document.querySelector('input[name="payment"]:checked').value;
+            let transactionId = '';
+            
+            if (paymentMethod === 'upi') {
+                transactionId = document.getElementById('transaction').value.trim();
+                if (!transactionId) {
+                    alert('Please enter your UPI transaction ID');
+                    return;
+                }
+            } else {
+                transactionId = document.getElementById('bankTransaction').value.trim();
+                if (!transactionId) {
+                    alert('Please enter your bank transaction ID');
+                    return;
+                }
+            }
+            
+            // In a real implementation, you would send this data to your server
+            console.log('Form submitted:', {
+                name,
+                email,
+                phone,
+                address,
+                product,
+                paymentMethod,
+                transactionId
+            });
+            
+            // Show success message
+            alert('Thank you for your order! We have received your payment and will process your order shortly. We will send confirmation details to your email.');
+            
+            // Reset form
+            this.reset();
+            
+            // Scroll to top
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Product details modal
+        function showProductDetails(productId) {
+            const modal = document.getElementById('productModal');
+            const modalContent = document.getElementById('modalContent');
+            
+            let content = '';
+            
+            switch(productId) {
+                case 'royal':
+                    content = `
+                        <h2 style="margin-bottom: 1rem; color: var(--brown);">The Royal Collection</h2>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                                <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Royal Collection" style="max-width: 300px; border: 1px solid rgba(58,50,38,0.1);">
+                                <div>
+                                    <p style="font-weight: bold; color: var(--gold); font-size: 1.2rem; margin-bottom: 0.5rem;">₹1,499 <span style="text-decoration: line-through; color: var(--light-brown); font-size: 1rem; font-weight: normal;">₹1,999</span></p>
+                                    <p style="margin-bottom: 1rem; color: var(--light-brown);">Our signature scented candles in hand-painted vintage boxes.</p>
+                                    <ul style="margin-bottom: 1.5rem; color: var(--light-brown); padding-left: 1.2rem;">
+                                        <li>60+ hours burn time</li>
+                                        <li>Available in lavender, sandalwood, and jasmine</li>
+                                        <li>Eco-friendly soy wax with cotton wicks</li>
+                                        <li>Hand-painted vintage-style box included</li>
+                                        <li>Perfect for gifting or personal use</li>
+                                    </ul>
+                                    <a href="#order" class="btn" onclick="closeModal()">Order Now</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 style="margin-bottom: 0.5rem; color: var(--brown);">Product Details</h3>
+                                <p style="color: var(--light-brown);">Each candle in The Royal Collection is hand-poured in small batches using premium soy wax and pure essential oils. The vintage-style boxes are hand-painted by local artisans and can be reused as keepsake boxes after the candle is finished. Our candles are free from parabens, phthalates, and other harmful chemicals.</p>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'letters':
+                    content = `
+                        <h2 style="margin-bottom: 1rem; color: var(--brown);">Timeless Letters</h2>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                                <img src="https://images.unsplash.com/photo-1515825838458-f2a94b20105a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Timeless Letters" style="max-width: 300px; border: 1px solid rgba(58,50,38,0.1);">
+                                <div>
+                                    <p style="font-weight: bold; color: var(--gold); font-size: 1.2rem; margin-bottom: 0.5rem;">₹999 <span style="text-decoration: line-through; color: var(--light-brown); font-size: 1rem; font-weight: normal;">₹1,299</span></p>
+                                    <p style="margin-bottom: 1rem; color: var(--light-brown);">Authentic vintage-style letters with personalized messages.</p>
+                                    <ul style="margin-bottom: 1.5rem; color: var(--light-brown); padding-left: 1.2rem;">
+                                        <li>Choose from 5 vintage paper styles</li>
+                                        <li>Customize with your message (up to 500 words)</li>
+                                        <li>Optional wax seal (+₹99)</li>
+                                        <li>Available in English or Telugu</li>
+                                        <li>Perfect for anniversaries, birthdays, or special occasions</li>
+                                    </ul>
+                                    <a href="#order" class="btn" onclick="closeModal()">Order Now</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 style="margin-bottom: 0.5rem; color: var(--brown);">Product Details</h3>
+                                <p style="color: var(--light-brown);">Our Timeless Letters are crafted using traditional paper aging techniques that give each piece a genuine antique appearance. We use archival-quality inks that won't fade over time. You can provide your own text or choose from our curated templates of romantic, nostalgic, or inspirational messages.</p>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'monsoon':
+                    content = `
+                        <h2 style="margin-bottom: 1rem; color: var(--brown);">Monsoon Special</h2>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                                <img src="https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Monsoon Special" style="max-width: 300px; border: 1px solid rgba(58,50,38,0.1);">
+                                <div>
+                                    <p style="font-weight: bold; color: var(--gold); font-size: 1.2rem; margin-bottom: 0.5rem;">₹1,299</p>
+                                    <p style="margin-bottom: 1rem; color: var(--light-brown);">New premium box with rain-inspired fragrances.</p>
+                                    <ul style="margin-bottom: 1.5rem; color: var(--light-brown); padding-left: 1.2rem;">
+                                        <li>Limited edition - only 100 boxes available</li>
+                                        <li>Rain-inspired fragrances: petrichor, wet earth, monsoon blooms</li>
+                                        <li>Handcrafted paper wrapping with waterproof lining</li>
+                                        <li>Includes small vintage-style postcard</li>
+                                        <li>50+ hours burn time</li>
+                                    </ul>
+                                    <a href="#order" class="btn" onclick="closeModal()">Pre-order Now</a>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 style="margin-bottom: 0.5rem; color: var(--brown);">Product Details</h3>
+                                <p style="color: var(--light-brown);">Our Monsoon Special captures the essence of the rainy season with unique fragrance blends developed by our perfumers. The packaging features handcrafted paper with a waterproof lining, making it perfect for gifting during the rainy season. Each box includes a small vintage-style postcard with a monsoon-themed message.</p>
+                            </div>
+                        </div>
+                    `;
+                    break;
+            }
+            
+            modalContent.innerHTML = content;
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('productModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside content
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('productModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Typewriter effect for Telugu logo
+        setTimeout(function() {
+            document.querySelector('.typewriter').style.borderRight = '2px solid ' + getComputedStyle(document.documentElement).getPropertyValue('--brown');
+        }, 2500);
+    </script>
+</body>
+</html>
